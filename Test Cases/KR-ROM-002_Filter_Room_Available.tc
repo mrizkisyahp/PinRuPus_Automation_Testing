@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Functional automation testing untuk memverifikasi bahwa admin dapat melakukan filter daftar ruangan berdasarkan status available pada halaman Admin CRUD Ruangan.</description>
+   <name>KR-ROM-002_Filter_Room_Available</name>
+   <tag>Admin CRUD Ruangan,Katalon,Filter,KR-ROM-002,Functional Automation</tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>babe697f-5a36-497f-b9c4-b56bf1553746</testCaseGuid>
+</TestCaseEntity>

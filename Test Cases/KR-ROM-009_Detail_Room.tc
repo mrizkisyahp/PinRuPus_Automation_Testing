@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Functional automation testing untuk memverifikasi bahwa admin dapat membuka halaman detail ruangan pada modul Admin CRUD Ruangan.</description>
+   <name>KR-ROM-009_Detail_Room</name>
+   <tag>Admin CRUD Ruangan,Katalon,KR-ROM-009,Detail Room,Functional Automation</tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dffa94f9-e92c-4463-af7d-62207fc4640c</testCaseGuid>
+</TestCaseEntity>

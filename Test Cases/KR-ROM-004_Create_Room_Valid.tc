@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Functional automation testing untuk memverifikasi bahwa admin dapat membuat ruangan baru dengan data valid pada modul Admin CRUD Ruangan.</description>
+   <name>KR-ROM-004_Create_Room_Valid</name>
+   <tag>Admin CRUD Ruangan,Katalon,KR-ROM-004,Create Room,Functional Automation</tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cb649038-4f07-41a8-bdba-978c486da2c4</testCaseGuid>
+</TestCaseEntity>

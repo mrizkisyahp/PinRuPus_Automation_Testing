@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Functional automation testing untuk memverifikasi bahwa admin dapat membuka form edit room pada modul Admin CRUD Ruangan.</description>
+   <name>KR-ROM-006_Open_Edit_Room_Form</name>
+   <tag>Admin CRUD Ruangan,Katalon,Edit Form,KR-ROM-006,Functional Automation</tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4846f1ca-0bf0-49a7-a0ea-53e7ebffef5c</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>KR-ROM-001_List_Room</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e7bfb0e6-854b-4323-a6aa-c871ddf7782d</testCaseGuid>
+</TestCaseEntity>

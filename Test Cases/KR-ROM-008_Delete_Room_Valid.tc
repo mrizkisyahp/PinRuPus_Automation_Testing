@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Functional automation testing untuk memverifikasi bahwa admin dapat menghapus room test pada modul Admin CRUD Ruangan.</description>
+   <name>KR-ROM-008_Delete_Room_Valid</name>
+   <tag>KR-ROM-008,Admin CRUD Ruangan,Katalon,Delete Room,Functional Automation</tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f4c2e051-fb1f-4154-9a43-5d29450f205d</testCaseGuid>
+</TestCaseEntity>

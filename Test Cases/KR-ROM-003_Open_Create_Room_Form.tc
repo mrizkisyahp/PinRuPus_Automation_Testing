@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Functional automation testing untuk memverifikasi bahwa admin dapat membuka form tambah ruangan baru pada modul Admin CRUD Ruangan.</description>
+   <name>KR-ROM-003_Open_Create_Room_Form</name>
+   <tag>Admin CRUD Ruangan,Katalon,KR-ROM-003,Create Form,Functional Automation</tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a4a885dd-fe9e-4280-8cd0-b27d74c40185</testCaseGuid>
+</TestCaseEntity>

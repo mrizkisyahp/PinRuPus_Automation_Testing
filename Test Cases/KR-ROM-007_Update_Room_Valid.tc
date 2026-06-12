@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Functional automation testing untuk memverifikasi bahwa admin dapat mengubah data ruangan dengan data valid pada modul Admin CRUD Ruangan.</description>
+   <name>KR-ROM-007_Update_Room_Valid</name>
+   <tag>KR-ROM-007,Admin CRUD Ruangan,Katalon,Update Room,Functional Automation</tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>262fb972-732c-4199-bce0-c98b21d32a7a</testCaseGuid>
+</TestCaseEntity>

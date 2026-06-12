@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>textarea_Fasilitas_ AC, Proyektor, Whiteboard</name>
+   <tag></tag>
+   <elementGuidId>fa05887c-b31e-474d-8aef-890f1bc08357</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@name = 'deskripsi_ruangan']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;deskripsi_ruangan&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>textarea</value>
+      <webElementGuid>c1d48c21-80f4-4d81-b3ed-1278899d6a45</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>deskripsi_ruangan</value>
+      <webElementGuid>3bc7b6da-d814-4a28-b099-d525e27eb278</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>rows</name>
+      <type>Main</type>
+      <value>4</value>
+      <webElementGuid>bd529ff1-93ab-4eaf-91cd-5469a3dd9100</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Fasilitas: AC, Proyektor, Whiteboard...</value>
+      <webElementGuid>9cb695bd-8c9f-498e-9cbe-b0691332273a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 transition-all resize-none</value>
+      <webElementGuid>c13c2c02-9b0b-4cc2-99d1-71da063ae9f3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Testing Katalon</value>
+      <webElementGuid>ab5ec8c9-912c-45d0-87cf-802d5c0f79a7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-807887bce9d19ed808eeee6eff420ada</value>
+      <webElementGuid>e91c8f82-8f7b-4299-85d1-e1a09c245d69</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = 'deskripsi_ruangan']</value>
+      <webElementGuid>448f301d-6fa3-48ec-8719-207201c18597</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = 'deskripsi_ruangan']</value>
+      <webElementGuid>4ee944d2-ef72-4abb-a9ea-7ecba1956f43</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//textarea[@name = 'deskripsi_ruangan' and @placeholder = 'Fasilitas: AC, Proyektor, Whiteboard...' and (text() = 'Testing Katalon' or . = 'Testing Katalon')]</value>
+      <webElementGuid>9a5de6fc-0184-4560-92b5-5a0724ff1b3d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Functional automation testing untuk memverifikasi bahwa admin dapat membuka halaman daftar booking pada modul Admin CRUD Booking.</description>
+   <name>KR-BKG-001_List_Booking_Admin</name>
+   <tag>Katalon,List Booking,KR-BKG-001,Admin CRUD Booking,Functional Automation</tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3d21b8d7-2c46-490f-8151-7fb420344cd3</testCaseGuid>
+</TestCaseEntity>

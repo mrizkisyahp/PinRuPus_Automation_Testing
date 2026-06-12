@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Functional automation testing untuk memverifikasi bahwa sistem menolak pembuatan ruangan baru apabila kapasitas yang diinput tidak valid.</description>
+   <name>KR-ROM-005_Create_Room_Invalid_Capacity</name>
+   <tag>Validation,Admin CRUD Ruangan,Katalon,KR-ROM-005,Functional Automation,Invalid Capacity</tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>917c3f46-77b6-405d-ac98-97fd2d3650f7</testCaseGuid>
+</TestCaseEntity>
